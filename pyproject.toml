@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "lihtc-calc"
+version = "0.1.0"
+description = "LIHTC transaction calculator — qualified basis, applicable fraction, 4%/9% credit, 15-year compliance, recapture, and investor IRR"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jay Patel", email = "thejaypatel1511@gmail.com" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Jaypatel1511/lihtc-calc"
+Repository = "https://github.com/Jaypatel1511/lihtc-calc"
