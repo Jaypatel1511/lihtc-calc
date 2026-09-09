@@ -1,6 +1,6 @@
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]
-build-backend = "setuptools.backends.legacy:build"
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "lihtc-calc"
@@ -13,5 +13,7 @@ requires-python = ">=3.9"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/Jaypatel1511/lihtc-calc"
+Homepage = "https://jaypatel1511.github.io/cdfi-superpowers/"
 Repository = "https://github.com/Jaypatel1511/lihtc-calc"
+Documentation = "https://github.com/Jaypatel1511/lihtc-calc#readme"
+Issues = "https://github.com/Jaypatel1511/lihtc-calc/issues"
